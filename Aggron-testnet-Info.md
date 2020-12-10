@@ -21,13 +21,13 @@ const SUDTDep = {
 }
 
 const OrderBookLockScript = {
-  codeHash: '0xd3e1c2da541fa74b48e95378753a6e99166a8dc4c4d1b46f714615732460f48a',
+  codeHash: '0x279bee9fa98959029766c0e0ce19cd91b7180fd15b600a9e95140149b524c53b',
   hashType: 'type',
   args: '',
 }
 
 const OrderBookDep = {
-  outPoint: { txHash: '0x5aabcb08b8ea52f6a46f4d878b8ff9534ed8d2a5003920d70d1ad400c268a7d3', index: '0x0' },
+  outPoint: { txHash: '0xca5a05802b7f93f4f3b5f371df0c7b6d5a05104563aabfa339747f78793b32f6', index: '0x0' },
   depType: 'code',
 }
 
