@@ -35,19 +35,19 @@ export const ERC20_ETH = {
   address: '0x0000000000000000000000000000000000000000',
 }
 
-export const ERC20_DAI = {
+const ERC20_DAI = {
   tokenName: 'DAI',
   decimals: 18,
   address: '0xC4401D8D5F05B958e6f1b884560F649CdDfD9615',
 }
 
-export const ERC20_USDT = {
+const ERC20_USDT = {
   tokenName: 'USDC',
   decimals: 6,
   address: '0x1cf98d2a2f5b0BFc365EAb6Ae1913C275bE2618F',
 }
 
-export const ERC20_USDC = {
+const ERC20_USDC = {
   tokenName: 'USDT',
   decimals: 6,
   address: '0x1F0D2251f51b88FaFc90f06F7022FF8d82154B1a',
