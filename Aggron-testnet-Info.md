@@ -29,7 +29,7 @@ const OrderBookDep = {
   depType: 'code',
 }
 
-export const ERC20_ETH = {
+const ERC20_ETH = {
   tokenName: 'ETH',
   decimals: 18,
   address: '0x0000000000000000000000000000000000000000',
