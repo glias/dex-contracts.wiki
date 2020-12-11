@@ -54,7 +54,6 @@ const ERC20_USDC = {
   decimals: 6,
   address: '0x1F0D2251f51b88FaFc90f06F7022FF8d82154B1a',
 }
-```
 
 const SHADOW_ERC20_SUDT = [
     {
@@ -90,3 +89,4 @@ const SHADOW_ERC20_SUDT = [
         }
     }
 ]
+```
