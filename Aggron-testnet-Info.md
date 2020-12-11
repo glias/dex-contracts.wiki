@@ -55,3 +55,38 @@ const ERC20_USDC = {
   address: '0x1F0D2251f51b88FaFc90f06F7022FF8d82154B1a',
 }
 ```
+
+const SHADOW_ERC20_SUDT = [
+    {
+        "issuerLockHash": "0xe7dd2956717c180e727cc0948cdc3275f247c18b7592b39adcebc0d0e1a906bb",
+        "info": {
+            "symbol": "ckETH",
+            "name": "ckETH",
+            "decimals": 18
+        }
+    },
+    {
+        "issuerLockHash": "0xb1eb6cf9c6b196b1ee1bc8e023698457e69171b274bb6a4d749a4c17e75474aa",
+        "info": {
+            "symbol": "ckDAI",
+            "name": "ckDAI",
+            "decimals": 18
+        }
+    },
+    {
+        "issuerLockHash": "0xc2e3ad2a8df87edb423222f656240fb80238694427440b434060125dbb74de26",
+        "info": {
+            "symbol": "ckUSDC",
+            "name": "ckUSDC",
+            "decimals": 6
+        }
+    },
+    {
+        "issuerLockHash": "0x2ec22c8d5ff22692b2ccce8aa172708a446aa1166ba899b9cb1561edb503cf66",
+        "info": {
+            "symbol": "ckUSDT",
+            "name": "ckUSDT",
+            "decimals": 6
+        }
+    }
+]
