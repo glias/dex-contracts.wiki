@@ -57,7 +57,7 @@ const ERC20_USDC = {
 
 const SHADOW_ERC20_SUDT = [
     {
-        "issuerLockHash": "0xe7dd2956717c180e727cc0948cdc3275f247c18b7592b39adcebc0d0e1a906bb",
+        "issuerLockHash": "0x3db27982a6ed62b280e5a35ac16f7d0ecdfd1a60dfa832f795d01574f373dc6d",
         "info": {
             "symbol": "ckETH",
             "name": "ckETH",
@@ -65,7 +65,7 @@ const SHADOW_ERC20_SUDT = [
         }
     },
     {
-        "issuerLockHash": "0xb1eb6cf9c6b196b1ee1bc8e023698457e69171b274bb6a4d749a4c17e75474aa",
+        "issuerLockHash": "0x1eb299bd0fa7084b86a64985ea5768d311c5f23029a0144e3d8724674d2ad429",
         "info": {
             "symbol": "ckDAI",
             "name": "ckDAI",
@@ -73,7 +73,7 @@ const SHADOW_ERC20_SUDT = [
         }
     },
     {
-        "issuerLockHash": "0xc2e3ad2a8df87edb423222f656240fb80238694427440b434060125dbb74de26",
+        "issuerLockHash": "0x3f368b808b322840863ea044f8ffe02948153a17fe01bd0cdcd8e6497c1572e8",
         "info": {
             "symbol": "ckUSDC",
             "name": "ckUSDC",
@@ -81,7 +81,7 @@ const SHADOW_ERC20_SUDT = [
         }
     },
     {
-        "issuerLockHash": "0x2ec22c8d5ff22692b2ccce8aa172708a446aa1166ba899b9cb1561edb503cf66",
+        "issuerLockHash": "0x0e1a4b3f951fc0a59daef4113c4e13d44ab240cac2c63cfe45942543882a95c9",
         "info": {
             "symbol": "ckUSDT",
             "name": "ckUSDT",
