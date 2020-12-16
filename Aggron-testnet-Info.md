@@ -57,14 +57,6 @@ const ERC20_USDC = {
 
 const SHADOW_ERC20_SUDT = [
   {
-    "issuerLockHash": "0x6fe3733cd9df22d05b8a70f7b505d0fb67fb58fb88693217135ff5079713e902",
-    "info": {
-      "symbol": "GLIA",
-      "name": "GLIA",
-      "decimals": 8
-    }
-  },
-  {
     "issuerLockHash": "0x870f906f90e26b81e51fee1d028d0876073961ec5065ed9bc5ec37785dda5f61",
     "info": {
       "symbol": "ckETH",
