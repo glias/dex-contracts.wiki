@@ -56,39 +56,37 @@ const ERC20_USDC = {
 }
 
 const SHADOW_ERC20_SUDT = [
-    {
-        "issuerLockHash": "0x3db27982a6ed62b280e5a35ac16f7d0ecdfd1a60dfa832f795d01574f373dc6d",
-        "info": {
-            "symbol": "ckETH",
-            "name": "ckETH",
-            "decimals": 18
-        }
-    },
-    [
-        {
-            "issuerLockHash": "0x1eb299bd0fa7084b86a64985ea5768d311c5f23029a0144e3d8724674d2ad429",
-            "info": {
-                "symbol": "ckDAI",
-                "name": "ckDAI",
-                "decimals": 18
-            }
-        },
-        {
-            "issuerLockHash": "0x3f368b808b322840863ea044f8ffe02948153a17fe01bd0cdcd8e6497c1572e8",
-            "info": {
-                "symbol": "ckUSDC",
-                "name": "ckUSDC",
-                "decimals": 6
-            }
-        },
-        {
-            "issuerLockHash": "0x0e1a4b3f951fc0a59daef4113c4e13d44ab240cac2c63cfe45942543882a95c9",
-            "info": {
-                "symbol": "ckUSDT",
-                "name": "ckUSDT",
-                "decimals": 6
-            }
-        }
-    ]
+  {
+    "issuerLockHash": "0x6fbc6cbba2f9f844bebd31bd0f7d7159e839f91b5718173570bc9d913c000e49",
+    "info": {
+      "symbol": "ckETH",
+      "name": "ckETH",
+      "decimals": 18
+    }
+  },
+  {
+    "issuerLockHash": "0xc0c5765f93f96900dfe5b4110daecec2903aed9102af3993de728ca9bf2158b6",
+    "info": {
+      "symbol": "ckDAI",
+      "name": "ckDAI",
+      "decimals": 18
+    }
+  },
+  {
+    "issuerLockHash": "0xe95143b5bb804737e7d44d57513ad051bc9b1a760bec60aa39a71abdfaac7a03",
+    "info": {
+      "symbol": "ckUSDC",
+      "name": "ckUSDC",
+      "decimals": 6
+    }
+  },
+  {
+    "issuerLockHash": "0x3b70b87744a1d62df5b196b65cecb58a7f81399438cddc3d24a8c2a88ca3d441",
+    "info": {
+      "symbol": "ckUSDT",
+      "name": "ckUSDT",
+      "decimals": 6
+    }
+  }
 ]
 ```
