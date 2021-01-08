@@ -9,39 +9,64 @@ const DEX_SERVER_URL = 'http://121.196.29.165:3030/'
 
 const FORCE_BRIDGER_SERVER_URL = 'http://121.196.29.165:3003'
 
-const GliasTypeScript = {
-    codeHash: '0xc5e5dcf215925f7ef4dfaf5f4b4f105bc321c02776d6e7d52a1db3fcd9d011a4',
-    hashType: 'type',
-    args: '0x6fe3733cd9df22d05b8a70f7b505d0fb67fb58fb88693217135ff5079713e902',
-}
-
 const SUDTDep = {
     outPoint: { txHash: '0xe12877ebd2c3c364dc46c5c992bcfaf4fee33fa13eebdf82c591fc9825aab769', index: '0x0' },
     depType: 'code',
 }
 
 const OrderBookLockScript = {
-    codeHash: '0x279bee9fa98959029766c0e0ce19cd91b7180fd15b600a9e95140149b524c53b',
+    codeHash: '0xccb2a529cf5d8d1f4713b2711e443f9cec62baed84da77019c776c65845bba48',
     hashType: 'type',
     args: '',
 }
 
 const OrderBookDep = {
-    outPoint: { txHash: '0xca5a05802b7f93f4f3b5f371df0c7b6d5a05104563aabfa339747f78793b32f6', index: '0x0' },
+    outPoint: { txHash: '0x4a1be94b4ff5f8d6e33cc38f3fa94171509b06e7ab5681e6fca8048d1d9604ee', index: '0x0' },
     depType: 'code',
 }
 
-const NewOrderBookLockScript = {
-    codeHash: '0xeecb069a62e02582a3e817dd33624462b6a57ab86addf5c8e20916ffb0d38e6d',
-    hashType: 'type',
-    args: '',
-}
-
-const NewOrderBookDep = {
-    outPoint: { txHash: '0x3f0076b57787b5a911c0b9802f348b301c28b7c14c88149b18ea6d532d00fcc7', index: '0x0' },
-    depType: 'code',
-}
-
+const SUDT_LIST = [
+  {
+    "issuerLockHash": "0x6fe3733cd9df22d05b8a70f7b505d0fb67fb58fb88693217135ff5079713e902",
+    "info": {
+      "symbol": "GLIA",
+      "name": "GLIA",
+      "decimals": 8
+    }
+  },
+  {
+    "issuerLockHash": "0xb9bd13d1714ce30c30aff25565e062fb2e94fac8c3e907494ad3108a1e92a4eb",
+    "info": {
+      "symbol": "ckETH",
+      "name": "ckETH",
+      "decimals": 18
+    }
+  },
+  {
+    "issuerLockHash": "0x98e36f9839717939ead871a687ce4b50f5f256baa843862ea5c0a2892e2113a2",
+    "info": {
+      "symbol": "ckDAI",
+      "name": "ckDAI",
+      "decimals": 18
+    }
+  },
+  {
+    "issuerLockHash": "0x4bfdb5f237b20133c18444974b65238404098ae37b2b710263ee95e0fe7c2552",
+    "info": {
+      "symbol": "ckUSDT",
+      "name": "ckUSDT",
+      "decimals": 6
+    }
+  },
+  {
+    "issuerLockHash": "0xd4732210ef6cfa5f61d9eee08fa1ca7a413f5bf8471b42a87f2d158b54b210bb",
+    "info": {
+      "symbol": "ckUSDC",
+      "name": "ckUSDC",
+      "decimals": 6
+    }
+  }
+]
 
 const ERC20_ETH = {
     tokenName: 'ETH',
@@ -66,39 +91,4 @@ const ERC20_USDC = {
     decimals: 6,
     address: '0x1F0D2251f51b88FaFc90f06F7022FF8d82154B1a',
 }
-
-const SHADOW_ERC20_SUDT = [
-  {
-    "issuerLockHash": "0x870f906f90e26b81e51fee1d028d0876073961ec5065ed9bc5ec37785dda5f61",
-    "info": {
-      "symbol": "ckETH",
-      "name": "ckETH",
-      "decimals": 18
-    }
-  },
-  {
-    "issuerLockHash": "0x18853fd62c15dff4b3b167537ad46da920b1dee9a6a0129f5c019a9fd8e05bb5",
-    "info": {
-      "symbol": "ckDAI",
-      "name": "ckDAI",
-      "decimals": 18
-    }
-  },
-  {
-    "issuerLockHash": "0x959438c314d991d436dcb6e0ba9a5ce88a57a80a61becd5771b54f0d499464da",
-    "info": {
-      "symbol": "ckUSDC",
-      "name": "ckUSDC",
-      "decimals": 6
-    }
-  },
-  {
-    "issuerLockHash": "0xe13911cca4f0f22164f033bc99c6b933708972070745024480b1e79d8f81ae05",
-    "info": {
-      "symbol": "ckUSDT",
-      "name": "ckUSDT",
-      "decimals": 6
-    }
-  }
-]
 ```
