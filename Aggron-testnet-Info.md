@@ -29,8 +29,8 @@ const SUDT_LIST = [
   {
     "issuerLockHash": "0x6fe3733cd9df22d05b8a70f7b505d0fb67fb58fb88693217135ff5079713e902",
     "info": {
-      "symbol": "Gliaswap Test Token",
-      "name": "GLIA",
+      "symbol": "GLIA",
+      "name": "Gliaswap Test Token",
       "decimals": 8
     }
   },
