@@ -35,7 +35,7 @@ const SUDT_LIST = [
     }
   },
   {
-    "issuerLockHash": "0xb9bd13d1714ce30c30aff25565e062fb2e94fac8c3e907494ad3108a1e92a4eb",
+    "issuerLockHash": "0x8462b20277bcbaa30d821790b852fb322d55c2b12e750ea91ad7059bc98dda4b",
     "info": {
       "symbol": "ckETH",
       "name": "ckETH",
@@ -43,7 +43,7 @@ const SUDT_LIST = [
     }
   },
   {
-    "issuerLockHash": "0x98e36f9839717939ead871a687ce4b50f5f256baa843862ea5c0a2892e2113a2",
+    "issuerLockHash": "0xe18b390fbeffbe7c7a03119b54a6493d29ea428d2e1dda3efa016110c0cc1125",
     "info": {
       "symbol": "ckDAI",
       "name": "ckDAI",
@@ -51,7 +51,7 @@ const SUDT_LIST = [
     }
   },
   {
-    "issuerLockHash": "0x4bfdb5f237b20133c18444974b65238404098ae37b2b710263ee95e0fe7c2552",
+    "issuerLockHash": "0x1e9d753bd0e2ef727cc32f31daa6d4f93c0130833dd7b176ce79eaa5442d32ec",
     "info": {
       "symbol": "ckUSDT",
       "name": "ckUSDT",
@@ -59,7 +59,7 @@ const SUDT_LIST = [
     }
   },
   {
-    "issuerLockHash": "0xd4732210ef6cfa5f61d9eee08fa1ca7a413f5bf8471b42a87f2d158b54b210bb",
+    "issuerLockHash": "0x9c3da505eac9e15cb7986c064728a130e75ab746416be0debf593e9e54f19464",
     "info": {
       "symbol": "ckUSDC",
       "name": "ckUSDC",
