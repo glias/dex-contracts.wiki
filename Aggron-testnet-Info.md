@@ -1,3 +1,4 @@
+```js
 const CKB_NODE_URL = 'http://121.196.29.165:8114/rpc'
 
 const CKB_INDEXER_URL = 'http://121.196.29.165:8114/indexer'
@@ -90,3 +91,4 @@ const ERC20_USDC = {
     decimals: 6,
     address: '0x1F0D2251f51b88FaFc90f06F7022FF8d82154B1a',
 }
+```
