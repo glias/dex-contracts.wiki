@@ -1,4 +1,3 @@
-```js
 const CKB_NODE_URL = 'http://121.196.29.165:8114/rpc'
 
 const CKB_INDEXER_URL = 'http://121.196.29.165:8114/indexer'
@@ -35,7 +34,7 @@ const SUDT_LIST = [
     }
   },
   {
-    "issuerLockHash": "0x17d4dd69794ba8074ab69718ab569a98ad89ab806f4b2ad95ef760595235ade6",
+    "issuerLockHash": "0x8462b20277bcbaa30d821790b852fb322d55c2b12e750ea91ad7059bc98dda4b",
     "info": {
       "symbol": "ckETH",
       "name": "ckETH",
@@ -43,7 +42,7 @@ const SUDT_LIST = [
     }
   },
   {
-    "issuerLockHash": "0x68f3851ff18c61218a67707b48cf8ed772973353a83693eb23ca7e7885032884",
+    "issuerLockHash": "0xe18b390fbeffbe7c7a03119b54a6493d29ea428d2e1dda3efa016110c0cc1125",
     "info": {
       "symbol": "ckDAI",
       "name": "ckDAI",
@@ -51,7 +50,7 @@ const SUDT_LIST = [
     }
   },
   {
-    "issuerLockHash": "0xd15bc6b88eebbb4e5c62de9e8349e2ec54ca1a7ee36a5b5288f0045ef3d00b98",
+    "issuerLockHash": "0x1e9d753bd0e2ef727cc32f31daa6d4f93c0130833dd7b176ce79eaa5442d32ec",
     "info": {
       "symbol": "ckUSDT",
       "name": "ckUSDT",
@@ -59,7 +58,7 @@ const SUDT_LIST = [
     }
   },
   {
-    "issuerLockHash": "0x2a24421f1ca1b3f90aaadd8e4906f44dcb573f66e0469021ca4da0ed3487d857",
+    "issuerLockHash": "0x9c3da505eac9e15cb7986c064728a130e75ab746416be0debf593e9e54f19464",
     "info": {
       "symbol": "ckUSDC",
       "name": "ckUSDC",
@@ -91,4 +90,3 @@ const ERC20_USDC = {
     decimals: 6,
     address: '0x1F0D2251f51b88FaFc90f06F7022FF8d82154B1a',
 }
-```
